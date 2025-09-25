@@ -1,0 +1,30 @@
+# Node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Builds de Angular
+dist/
+tmp/
+out-tsc/
+
+# Archivos de compilación e IDE
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+.history/
+
+# Sistema operativo
+*.swp
+*.swo
+
+# Coverage / tests
+coverage/
+*.lcov
+
+# Ambiente local
+.env
+.env.local
+.env.*.local
